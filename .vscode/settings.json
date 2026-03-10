@@ -1,0 +1,5 @@
+{
+    "python.condaPath": "C:\\Users\\HP\\miniforge3\\Scripts\\conda.exe",
+    "python.defaultInterpreterPath": "C:\\Users\\HP\\miniforge3\\envs\\vscode_test_env\\python.exe",
+    "python.terminal.activateEnvironment": true
+}
